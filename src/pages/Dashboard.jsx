@@ -4,7 +4,40 @@ function Dashboard() {
   return (
     <div>
       <div>
-        <h2>This is the required elements:</h2>
+        <div>
+          <h1 className="text-4xl font-black font-sans-serif p-4">Dashboard</h1>
+        </div>
+
+        <nav className="text-2xl flex justify-around border-green-500 w-full border-b-3 mb-20 ">
+          <a href="/">Home</a>
+          <a href="/feature">Features</a>
+          <a href="/about">About</a>
+          <a href="/contact">Contact</a>
+          <a href="/login">Login</a>
+          <a href="/signup">SignUp</a>
+        </nav>
+
+        <h2 className="text-3xl text-center font-bold">
+          Welcome to Dashboard Overview
+        </h2>
+      </div>
+
+      <div>
+        <article className="m-4"> This is where the whole will be</article>
+      </div>
+
+      <div className="text-center">
+        <button className=" m-4 p-2 border-none rounded-md w-60 text-2xl bg-green-600">
+          Get Started
+        </button>
+      </div>
+
+      <div>
+        <feature-cards className="border-amber-300 ">
+          <p> This is one</p>
+          <p> This is one</p>
+          <p> This is one</p>
+        </feature-cards>
       </div>
     </div>
   );

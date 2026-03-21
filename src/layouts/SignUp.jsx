@@ -122,7 +122,7 @@ function SignUp() {
           <p className="text-sm mt-3 text-center ">
             Already have an account?...{" "}
           </p>
-          <a href="/login" className="text-blue-500">
+          <a href="/" className="text-blue-500">
             Login
           </a>
         </div>
